@@ -29,3 +29,7 @@ local-phpinfo.php
 
 # Logs
 *.log
+
+# Runtime data
+server/db.json
+
