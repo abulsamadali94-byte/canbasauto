@@ -1,0 +1,31 @@
+﻿# Dependencies / build
+node_modules/
+dist/
+.vite/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# WordPress local/runtime
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backups/
+wp-content/debug.log
+wp-config.php
+*.sql
+*.sql.gz
+
+# LocalWP
+local-phpinfo.php
+
+# Logs
+*.log
